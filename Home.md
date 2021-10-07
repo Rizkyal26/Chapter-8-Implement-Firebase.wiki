@@ -67,4 +67,25 @@ Karena game ini bisa dijalankan secara Offline atau Online. Maka untuk penyimpan
 
 ## 4. Technical Design 
 ### 4.1 Class Diagram
-![](https://postimg.cc/grnMWw7N)
+![](https://github.com/Rizkyal26/Chapter-8-Implement-Firebase/blob/Step1/Wiki_Images/Class%20Diagram.drawio.png) <br>
+
+### 4.2 Activity Diagram 
+![](https://github.com/Rizkyal26/Chapter-8-Implement-Firebase/blob/Step1/Wiki_Images/UML.drawio.png)
+
+## 5 Administrative Data
+### 5.1 Server 
+| ITEM | VALUE | 
+| ------ | ------ | 
+| HOST IP | 74.125.24.100 | 
+| DOMAIN NAME | https://console.firebase.google.com/ | 
+
+### 5.2 Storage
+| ITEM | VALUE | 
+| ------ | ------ | 
+| Domain Name | gs://dilo-incremental-game-7c739.appspot.com | 
+
+### 5.3 OTHER
+| ITEM | VALUE | 
+| ------ | ------ | 
+| PROJECT NAME | INCREMENTAL GAME |
+| PACKAGE NAME |  com.Agate.IncrementalGame
